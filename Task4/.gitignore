@@ -1,0 +1,18 @@
+# План Terraform можно сохранить под любым именем. В Task4 разрешаем
+# только материалы сдачи. Состояние, планы, ключи, токены и служебные
+# каталоги остаются локальными. Новые материалы добавляем в список явно.
+/*
+!/.gitignore
+!/.gitkeep
+!/.terraform.lock.hcl
+!/main.tf
+!/variables.tf
+!/outputs.tf
+
+# В этом файле только параметры стенда. Доступ передается через окружение.
+!/terraform.tfvars
+
+!/diagram.drawio
+!/diagram.png
+!/terraform-apply.png
+!/justification.md

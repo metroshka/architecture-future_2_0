@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="future-deployment" name="Автоматизация развертывания">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1600" pageHeight="1020" background="#ffffff" arrows="1" connect="1" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=32;fontColor=#19364a;fontStyle=1;" value="Будущее 2.0 · автоматизация развертывания в Yandex Cloud" connectable="0">
+          <mxGeometry x="40" y="14" width="1500" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#3e596b;fontStyle=0;" value="Учебный стенд платформы данных для размещения загрузчика P6" connectable="0">
+          <mxGeometry x="42" y="60" width="835" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="key-manual" parent="1" vertex="1" style="rounded=1;arcSize=6;absoluteArcSize=1;fillColor=#f1f8f6;strokeColor=#55857d;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="971" y="64" width="21" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="key-manual-label" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Вручную" connectable="0">
+          <mxGeometry x="1001" y="60" width="104" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="key-terraform" parent="1" vertex="1" style="rounded=1;arcSize=6;absoluteArcSize=1;fillColor=#f2f7fb;strokeColor=#6889a0;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="1108" y="64" width="21" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="key-terraform-label" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Через Terraform" connectable="0">
+          <mxGeometry x="1138" y="60" width="143" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="key-input" parent="1" vertex="1" style="rounded=0;arcSize=0;absoluteArcSize=1;fillColor=#fff8e9;strokeColor=#866736;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="1293" y="64" width="21" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="key-input-label" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Файлы и образ ОС" connectable="0">
+          <mxGeometry x="1323" y="60" width="240" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="manual" parent="1" vertex="1" style="rounded=1;arcSize=12;absoluteArcSize=1;fillColor=#ffffff;strokeColor=#b1cfca;strokeWidth=1;container=0;pointerEvents=0;" value="">
+          <mxGeometry x="28" y="102" width="1544" height="359" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-accent" parent="1" vertex="1" style="rounded=0;arcSize=0;absoluteArcSize=1;fillColor=#186962;strokeColor=none;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="29" y="116" width="4" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-title" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=22;fontColor=#186962;fontStyle=1;" value="Подготовка и запуск вручную" connectable="0">
+          <mxGeometry x="55" y="114" width="1490" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-sub" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Облако, каталог и права доступа настраивают один раз. При каждом развертывании оператор проверяет план изменений." connectable="0">
+          <mxGeometry x="55" y="147" width="1490" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="managed" parent="1" vertex="1" style="rounded=1;arcSize=12;absoluteArcSize=1;fillColor=#ffffff;strokeColor=#b8cedc;strokeWidth=1;container=0;pointerEvents=0;" value="">
+          <mxGeometry x="28" y="511" width="1544" height="481" as="geometry" />
+        </mxCell>
+        <mxCell id="managed-accent" parent="1" vertex="1" style="rounded=0;arcSize=0;absoluteArcSize=1;fillColor=#245780;strokeColor=none;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="29" y="525" width="4" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="managed-title" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=22;fontColor=#245780;fontStyle=1;" value="Ресурсы под управлением Terraform" connectable="0">
+          <mxGeometry x="55" y="523" width="1490" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="managed-sub" parent="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Terraform создает пять ресурсов в каталоге sprint11. Для загрузочного диска используется готовый образ Ubuntu. Установка загрузчика P6 в этот этап не входит." connectable="0">
+          <mxGeometry x="55" y="556" width="1490" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f1f8f6;strokeColor=#55857d;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#186962;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Облако · future-2-0&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Создать облако и привязать&lt;br/&gt;действующий платежный аккаунт&lt;/div&gt;">
+          <mxGeometry x="60" y="188" width="360" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="folder" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f1f8f6;strokeColor=#55857d;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#186962;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Каталог · sprint11&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Создать отдельный каталог&lt;br/&gt;для ресурсов стенда&lt;/div&gt;">
+          <mxGeometry x="590" y="188" width="420" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="account" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f1f8f6;strokeColor=#55857d;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#186962;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Сервисный аккаунт Terraform&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Создать аккаунт с правами&lt;br/&gt;на сеть, ВМ и диски каталога&lt;/div&gt;">
+          <mxGeometry x="1180" y="188" width="360" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="config" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#fff8e9;strokeColor=#866736;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#74562b;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Конфигурация · Task4&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;main.tf · variables.tf&lt;br/&gt;outputs.tf · terraform.tfvars&lt;/div&gt;">
+          <mxGeometry x="60" y="339" width="360" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="operator" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#e4f3ef;strokeColor=#348278;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#186962;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Terraform в Cloud Shell&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;terraform init → terraform plan&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#3e596b;font-size:16px;font-weight:normal;line-height:22px;&quot;&gt;Проверить план и запустить terraform apply&lt;/div&gt;">
+          <mxGeometry x="590" y="339" width="420" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f1f8f6;strokeColor=#55857d;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#186962;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Аутентификация в Cloud Shell&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Получить временный IAM-токен&lt;br/&gt;сервисного аккаунта&lt;/div&gt;">
+          <mxGeometry x="1180" y="339" width="360" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud-folder" edge="1" source="cloud" target="folder" value="" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-account" edge="1" source="folder" target="account" value="" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-id" edge="1" source="folder" target="operator" value="ID каталога" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=0.50000000;exitY=1.00000000;exitPerimeter=0;entryX=0.50000000;entryY=0.00000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="61.00" y="-0.50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="account-auth" edge="1" source="account" target="auth" value="" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=0.50000000;exitY=1.00000000;exitPerimeter=0;entryX=0.50000000;entryY=0.00000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tf-files" edge="1" source="config" target="operator" value="Файлы проекта" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tf-auth" edge="1" source="auth" target="operator" value="IAM-токен" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=0.00000000;exitY=0.50000000;exitPerimeter=0;entryX=1.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apply" edge="1" source="operator" target="managed" value="Провайдер Terraform вызывает API Yandex Cloud" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#186962;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=0.50000000;exitY=1.00000000;exitPerimeter=0;entryX=0.50000000;entryY=0.00000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="183.00" y="13.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vpc" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f2f7fb;strokeColor=#6889a0;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#245780;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;yandex_vpc_network&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Виртуальная сеть VPC&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#3e596b;font-size:16px;font-weight:normal;line-height:22px;&quot;&gt;platform-network&lt;/div&gt;">
+          <mxGeometry x="60" y="665" width="360" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="subnet" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f2f7fb;strokeColor=#6889a0;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#245780;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;yandex_vpc_subnet&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Подсеть 10.11.0.0/24&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#3e596b;font-size:16px;font-weight:normal;line-height:22px;&quot;&gt;Зона ru-central1-a&lt;/div&gt;">
+          <mxGeometry x="590" y="602" width="420" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="sg" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#f2f7fb;strokeColor=#6889a0;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#245780;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;yandex_vpc_security_group&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Группа безопасности platform-sg&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#3e596b;font-size:16px;font-weight:normal;line-height:22px;&quot;&gt;Входящие подключения запрещены&lt;br/&gt;Исходящие разрешены для обновлений&lt;/div&gt;">
+          <mxGeometry x="590" y="729" width="420" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="image" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#fff8e9;strokeColor=#866736;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#74562b;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;Публичный образ Yandex Cloud&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Ubuntu 24.04 LTS&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#3e596b;font-size:16px;font-weight:normal;line-height:22px;&quot;&gt;Источник данных yandex_compute_image&lt;/div&gt;">
+          <mxGeometry x="60" y="870" width="360" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="disk" parent="1" vertex="1" style="shape=cylinder3;size=10;boundedLbl=0;spacingTop=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#19364a;fillColor=#eaf3f8;strokeColor=#557a90;strokeWidth=1.5;" value="&lt;div style=&quot;font-family:Arial;color:#3f657a;font-size:15px;font-weight:bold;line-height:21px;&quot;&gt;yandex_compute_disk&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#19364a;font-size:18px;font-weight:bold;line-height:24px;&quot;&gt;Загрузочный диск&lt;/div&gt;&lt;div style=&quot;font-family:Arial;color:#3e596b;font-size:16px;font-weight:normal;line-height:22px;&quot;&gt;Сетевой HDD · 20 ГБ · ru-central1-a&lt;/div&gt;">
+          <mxGeometry x="590" y="864" width="420" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="vm" parent="1" vertex="1" style="rounded=1;arcSize=20;absoluteArcSize=1;fillColor=#f2f7fb;strokeColor=#6889a0;strokeWidth=1.5;container=1;collapsible=0;recursiveResize=0;" value="">
+          <mxGeometry x="1180" y="602" width="360" height="362" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-type" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;fontColor=#245780;fontStyle=1;" value="yandex_compute_instance" connectable="0">
+          <mxGeometry x="7" y="12" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-name" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=19;fontColor=#19364a;fontStyle=1;" value="ВМ data-loader-vm" connectable="0">
+          <mxGeometry x="7" y="36" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-cpu" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="2 vCPU · гарантированная доля 20 %" connectable="0">
+          <mxGeometry x="7" y="66" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-ram" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Intel Ice Lake · 2 ГБ RAM · ru-central1-a" connectable="0">
+          <mxGeometry x="7" y="90" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-nic" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;fontColor=#245780;fontStyle=1;" value="network_interface" connectable="0">
+          <mxGeometry x="7" y="139" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-nic-title" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#19364a;fontStyle=1;" value="Сетевой интерфейс ВМ" connectable="0">
+          <mxGeometry x="7" y="163" width="346" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-internal" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Внутренний IPv4 из подсети" connectable="0">
+          <mxGeometry x="7" y="192" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-nat" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="nat = true · динамический публичный IPv4" connectable="0">
+          <mxGeometry x="7" y="216" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-boot" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;fontColor=#245780;fontStyle=1;" value="boot_disk" connectable="0">
+          <mxGeometry x="7" y="271" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-boot-label" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#19364a;fontStyle=1;" value="Загрузка с сетевого HDD" connectable="0">
+          <mxGeometry x="7" y="296" width="346" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-os" parent="vm" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#3e596b;fontStyle=0;" value="Ubuntu 24.04 LTS" connectable="0">
+          <mxGeometry x="7" y="324" width="346" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-rule-nic" parent="vm" vertex="1" style="rounded=0;arcSize=0;absoluteArcSize=1;fillColor=#afc9da;strokeColor=none;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="15" y="125" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-rule-boot" parent="vm" vertex="1" style="rounded=0;arcSize=0;absoluteArcSize=1;fillColor=#afc9da;strokeColor=none;strokeWidth=1;pointerEvents=0;" value="" connectable="0">
+          <mxGeometry x="15" y="254" width="330" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="network-subnet" edge="1" source="vpc" target="subnet" value="network_id" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#36576b;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.23214286;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="462" y="691" />
+              <mxPoint x="462" y="653" />
+            </Array>
+            <mxPoint x="40.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="network-sg" edge="1" source="vpc" target="sg" value="network_id" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#36576b;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.76785714;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="462" y="751" />
+              <mxPoint x="462" y="785" />
+            </Array>
+            <mxPoint x="38.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="image-disk" edge="1" source="image" target="disk" value="image_id" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#36576b;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subnet-vm" edge="1" source="subnet" target="vm" value="subnet_id" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#36576b;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.41988950;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1146" y="653" />
+              <mxPoint x="1146" y="754" />
+            </Array>
+            <mxPoint x="-67.50" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sg-vm" edge="1" source="sg" target="vm" value="security_group_ids" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#36576b;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.50552486;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="disk-vm" edge="1" source="disk" target="vm" value="boot_disk.disk_id" parent="1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=9;startArrow=none;strokeWidth=1.7;strokeColor=#36576b;fontSize=15;fontFamily=Arial;fontColor=#19364a;labelBackgroundColor=#ffffff;align=center;verticalAlign=middle;exitX=1.00000000;exitY=0.50000000;exitPerimeter=0;entryX=0.00000000;entryY=0.87016575;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.00" y="-16.00" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

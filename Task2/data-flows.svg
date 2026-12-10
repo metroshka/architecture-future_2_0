@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1360" viewBox="0 0 1600 1360" role="img" aria-labelledby="title desc">
+  <title id="title">Будущее 2.0 · потоки данных</title>
+  <desc id="desc">Клинический обмен с медицинским ИИ, передача разрешенных срезов в витрину, расчет показателей и выдача отчетов.</desc>
+  <defs>
+    <marker id="arrow-clinical" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0.6 L 10 5 L 0 9.4 Z" fill="#186962" />
+    </marker>
+    <marker id="arrow-analytic" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0.6 L 10 5 L 0 9.4 Z" fill="#36576b" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1360" fill="#ffffff" />
+  <g id="heading">
+    <text x="40" y="44.88" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#19364a" text-anchor="start">Будущее 2.0 · потоки данных</text>
+  </g>
+  <g id="scope">
+    <text x="42" y="77.94" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#3e596b" text-anchor="start">Целевая архитектура через год · диаграмма потоков данных (DFD)</text>
+  </g>
+  <g id="legend">
+    <text x="775" y="77.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#3e596b" text-anchor="start">P — процесс обработки   ·   D — хранилище данных   ·   E — внешний участник</text>
+  </g>
+  <rect id="clinical-frame" x="28" y="102" width="1544" height="324" fill="#ffffff" stroke="#b1cfca" rx="6.0" />
+  <rect id="clinical-accent" x="29" y="116" width="4" height="43" fill="#186962" stroke="none" rx="0.0" />
+  <g id="clinical-title">
+    <text x="55" y="136.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#186962" text-anchor="start">Клинический обмен с медицинским ИИ</text>
+  </g>
+  <g id="clinical-sub">
+    <text x="55" y="163.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#3e596b" text-anchor="start">Система клиники передает исследование через защищенный клинический API и связывает ответ с запросом врача.</text>
+  </g>
+  <rect id="ingestion-frame" x="28" y="443" width="1544" height="533" fill="#ffffff" stroke="#b8cedc" rx="6.0" />
+  <rect id="ingestion-accent" x="29" y="457" width="4" height="43" fill="#245780" stroke="none" rx="0.0" />
+  <g id="ingestion-title">
+    <text x="55" y="477.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#245780" text-anchor="start">Передача разрешенных данных в витрину</text>
+  </g>
+  <g id="ingestion-sub">
+    <text x="55" y="504.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#3e596b" text-anchor="start">Клиника публикует наборы по согласованным контрактам. Медкарты, истории болезней и результаты исследований исключены из всех аналитических наборов.</text>
+  </g>
+  <rect id="reporting-frame" x="28" y="993" width="1544" height="341" fill="#ffffff" stroke="#b8cedc" rx="6.0" />
+  <rect id="reporting-accent" x="29" y="1007" width="4" height="43" fill="#245780" stroke="none" rx="0.0" />
+  <g id="reporting-title">
+    <text x="55" y="1027.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#245780" text-anchor="start">Расчет показателей и выдача отчетов</text>
+  </g>
+  <g id="reporting-sub">
+    <text x="55" y="1054.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#3e596b" text-anchor="start">D4 — та же витрина, которую пополнил загрузчик. Power BI применяет права к строкам и показателям, портал выдает отчет.</text>
+  </g>
+  <g id="doctor">
+    <rect x="60" y="193" width="252" height="84" rx="0" fill="#fff8e9" stroke="#866736" stroke-width="1.5" />
+    <text x="186.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#74562b" text-anchor="middle">E1 · Клиники</text>
+    <text x="186.0" y="251.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Лечащий врач</text>
+  </g>
+  <g id="clinic-system">
+    <rect x="625" y="193" width="308" height="84" rx="10" fill="#f1f8f6" stroke="#55857d" stroke-width="1.5" />
+    <text x="779.0" y="219.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#186962" text-anchor="middle">P1 · Клиники</text>
+    <text x="779.0" y="240.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Оформить запрос и</text>
+    <text x="779.0" y="261.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">выдать заключение</text>
+  </g>
+  <g id="ai">
+    <rect x="1230" y="193" width="310" height="84" rx="10" fill="#f1f8f6" stroke="#55857d" stroke-width="1.5" />
+    <text x="1385.0" y="219.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#186962" text-anchor="middle">P2 · Медицинский ИИ</text>
+    <text x="1385.0" y="240.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Проанализировать</text>
+    <text x="1385.0" y="261.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">исследование</text>
+  </g>
+  <g id="clinical-store">
+    <path d="M 625 349 C 625 337 933 337 933 349 V 397 C 933 409 625 409 625 397 Z" fill="#edf6f2" stroke="#507d72" stroke-width="1.5" />
+    <path d="M 625 349 C 625 361.15 933 361.15 933 349" fill="none" stroke="#507d72" stroke-width="1.2" />
+    <text x="779.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#36685d" text-anchor="middle">D1 · Клинический DWH</text>
+    <text x="779.0" y="393.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Исследования и заключения</text>
+  </g>
+  <g id="services">
+    <path d="M 60 545 C 60 533 312 533 312 545 V 610 C 312 622 60 622 60 610 Z" fill="#eaf3f8" stroke="#557a90" stroke-width="1.5" />
+    <path d="M 60 545 C 60 557.15 312 557.15 312 545" fill="none" stroke="#557a90" stroke-width="1.2" />
+    <text x="186.0" y="576.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#3f657a" text-anchor="middle">D2 · Клинический DWH</text>
+    <text x="186.0" y="597.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Учет оказанных услуг</text>
+  </g>
+  <g id="projection">
+    <rect x="535" y="536" width="270" height="83" rx="10" fill="#f2f7fb" stroke="#6889a0" stroke-width="1.5" />
+    <text x="670.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#245780" text-anchor="middle">P3 · Клинический DWH</text>
+    <text x="670.0" y="583.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Сформировать срез</text>
+    <text x="670.0" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">в SQL-представлении</text>
+  </g>
+  <g id="bank-records">
+    <path d="M 60 665 C 60 653 312 653 312 665 V 730 C 312 742 60 742 60 730 Z" fill="#eaf3f8" stroke="#557a90" stroke-width="1.5" />
+    <path d="M 60 665 C 60 677.15 312 677.15 312 665" fill="none" stroke="#557a90" stroke-width="1.2" />
+    <text x="186.0" y="696.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#3f657a" text-anchor="middle">D3 · Банк</text>
+    <text x="186.0" y="717.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Банковская БД</text>
+  </g>
+  <g id="fintech">
+    <rect x="535" y="656" width="270" height="83" rx="10" fill="#f2f7fb" stroke="#6889a0" stroke-width="1.5" />
+    <text x="670.0" y="682.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#245780" text-anchor="middle">P4 · Банк / финтех-сервис</text>
+    <text x="670.0" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Подготовить</text>
+    <text x="670.0" y="724.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">финансовый срез</text>
+  </g>
+  <g id="pharma">
+    <rect x="60" y="777" width="252" height="69" rx="0" fill="#fff8e9" stroke="#866736" stroke-width="1.5" />
+    <text x="186.0" y="806.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#74562b" text-anchor="middle">E2 · Будущий партнер</text>
+    <text x="186.0" y="827.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Фармкомпания</text>
+  </g>
+  <g id="electronics">
+    <rect x="60" y="885" width="252" height="70" rx="0" fill="#fff8e9" stroke="#866736" stroke-width="1.5" />
+    <text x="186.0" y="904.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#74562b" text-anchor="middle">E3 · Будущий партнер</text>
+    <text x="186.0" y="925.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Производитель</text>
+    <text x="186.0" y="946.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">электроники</text>
+  </g>
+  <g id="partner-adapter">
+    <rect x="535" y="827" width="270" height="83" rx="10" fill="#f2f7fb" stroke="#6889a0" stroke-width="1.5" />
+    <text x="670.0" y="853.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#245780" text-anchor="middle">P5 · Платформа / адаптер</text>
+    <text x="670.0" y="874.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Принять набор</text>
+    <text x="670.0" y="895.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">партнера по контракту</text>
+  </g>
+  <g id="loader">
+    <rect x="1018" y="655" width="232" height="86" rx="10" fill="#f2f7fb" stroke="#6889a0" stroke-width="1.5" />
+    <text x="1134.0" y="682.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#245780" text-anchor="middle">P6 · Платформа / загрузчик</text>
+    <text x="1134.0" y="703.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Проверить поля и</text>
+    <text x="1134.0" y="724.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">загрузить партию</text>
+  </g>
+  <g id="mart-in">
+    <path d="M 1364 661 C 1364 649 1554 649 1554 661 V 735 C 1554 747 1364 747 1364 735 Z" fill="#eaf3f8" stroke="#557a90" stroke-width="1.5" />
+    <path d="M 1364 661 C 1364 673.15 1554 673.15 1554 661" fill="none" stroke="#557a90" stroke-width="1.2" />
+    <text x="1459.0" y="686.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#3f657a" text-anchor="middle">D4 · Платформа / витрина</text>
+    <text x="1459.0" y="707.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Разрешенные срезы</text>
+    <text x="1459.0" y="728.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">и агрегаты</text>
+  </g>
+  <g id="aggregate">
+    <rect x="60" y="1138" width="252" height="85" rx="10" fill="#f2f7fb" stroke="#6889a0" stroke-width="1.5" />
+    <text x="186.0" y="1165.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#245780" text-anchor="middle">P7 · Витрина / аналитическая БД</text>
+    <text x="186.0" y="1186.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Рассчитать агрегаты</text>
+    <text x="186.0" y="1207.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">для частых срезов</text>
+  </g>
+  <g id="mart-out">
+    <path d="M 535 1144 C 535 1132 805 1132 805 1144 V 1218 C 805 1230 535 1230 535 1218 Z" fill="#eaf3f8" stroke="#557a90" stroke-width="1.5" />
+    <path d="M 535 1144 C 535 1156.15 805 1156.15 805 1144" fill="none" stroke="#557a90" stroke-width="1.2" />
+    <text x="670.0" y="1169.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#3f657a" text-anchor="middle">D4 · Платформа / витрина</text>
+    <text x="670.0" y="1190.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Разрешенные срезы</text>
+    <text x="670.0" y="1211.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">и агрегаты</text>
+  </g>
+  <g id="report">
+    <rect x="1003" y="1138" width="238" height="85" rx="10" fill="#f2f7fb" stroke="#6889a0" stroke-width="1.5" />
+    <text x="1122.0" y="1165.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#245780" text-anchor="middle">P8 · Платформа данных</text>
+    <text x="1122.0" y="1186.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Сформировать отчет</text>
+    <text x="1122.0" y="1207.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">в пределах роли</text>
+  </g>
+  <g id="clinic-manager">
+    <rect x="1364" y="1088" width="190" height="70" rx="0" fill="#fff8e9" stroke="#866736" stroke-width="1.5" />
+    <text x="1459.0" y="1107.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#74562b" text-anchor="middle">E4 · Пользователь</text>
+    <text x="1459.0" y="1128.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Руководитель</text>
+    <text x="1459.0" y="1149.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">клиники</text>
+  </g>
+  <g id="office">
+    <rect x="1364" y="1240" width="190" height="70" rx="0" fill="#fff8e9" stroke="#866736" stroke-width="1.5" />
+    <text x="1459.0" y="1270.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#74562b" text-anchor="middle">E5 · Пользователь</text>
+    <text x="1459.0" y="1291.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#19364a" text-anchor="middle">Головной офис</text>
+  </g>
+  <g id="order">
+    <polyline points="312,214 625,214" fill="none" stroke="#186962" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-clinical)" />
+    <text x="468" y="206.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Запрос анализа</text>
+  </g>
+  <g id="shown">
+    <polyline points="625,257 312,257" fill="none" stroke="#186962" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-clinical)" />
+    <text x="468" y="249.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Заключение для врача</text>
+  </g>
+  <g id="study">
+    <polyline points="933,214 1230,214" fill="none" stroke="#186962" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-clinical)" />
+    <text x="1081" y="206.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Исследование и номер запроса</text>
+  </g>
+  <g id="interpretation">
+    <polyline points="1230,257 933,257" fill="none" stroke="#186962" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-clinical)" />
+    <text x="1081" y="249.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Заключение по запросу</text>
+  </g>
+  <g id="retrieve">
+    <polyline points="706,340 706,277" fill="none" stroke="#186962" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-clinical)" />
+    <text x="603" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Данные исследования</text>
+  </g>
+  <g id="record">
+    <polyline points="846,277 846,340" fill="none" stroke="#186962" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-clinical)" />
+    <text x="963" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Заключение для медкарты</text>
+  </g>
+  <g id="service-facts">
+    <polyline points="312,578 535,578" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="423" y="549.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Записи об оказанных</text>
+    <text x="423" y="566.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">услугах</text>
+  </g>
+  <g id="allowed">
+    <polyline points="805,578 1134,578 1134,655" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="970" y="550.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Клиника, период,</text>
+    <text x="970" y="567.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">количество услуг (пример)</text>
+  </g>
+  <g id="bank-facts">
+    <polyline points="312,698 535,698" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="423" y="688.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Записи по продукту</text>
+  </g>
+  <g id="finance">
+    <polyline points="805,698 1018,698" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="910" y="670.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Финансовый срез</text>
+    <text x="910" y="687.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">за период</text>
+  </g>
+  <g id="drug-supply">
+    <polyline points="312,812 494,812 494,849 535,849" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="405" y="783.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Поставки препаратов</text>
+    <text x="405" y="800.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">за период (пример)</text>
+  </g>
+  <g id="part-supply">
+    <polyline points="312,920 494,920 494,891 535,891" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="417" y="941.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Поставки комплектующих</text>
+    <text x="417" y="958.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">за период (пример)</text>
+  </g>
+  <g id="partner-data">
+    <polyline points="805,869 1134,869 1134,741" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="966" y="840.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Поля набора и</text>
+    <text x="966" y="857.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">версия контракта</text>
+  </g>
+  <g id="accepted">
+    <polyline points="1250,698 1364,698" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="1307" y="671.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Принятая</text>
+    <text x="1307" y="688.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">партия</text>
+  </g>
+  <g id="read-data">
+    <polyline points="535,1159 312,1159" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="423" y="1149.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Разрешенные срезы</text>
+  </g>
+  <g id="save-aggregates">
+    <polyline points="312,1203 535,1203" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="423" y="1193.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Рассчитанные агрегаты</text>
+  </g>
+  <g id="report-data">
+    <polyline points="805,1180 1003,1180" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="903" y="1151.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Срезы, агрегаты,</text>
+    <text x="903" y="1168.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">дата обновления</text>
+  </g>
+  <g id="clinic-query">
+    <polyline points="1364,1104 1065,1104 1065,1138" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="1213" y="1095.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Период и выбранный срез</text>
+  </g>
+  <g id="clinic-report">
+    <polyline points="1178,1138 1178,1132 1364,1132" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="1271" y="1125.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Отчет своей клиники</text>
+  </g>
+  <g id="office-query">
+    <polyline points="1364,1293 1065,1293 1065,1223" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="1213" y="1283.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Период и выбранный срез</text>
+  </g>
+  <g id="office-report">
+    <polyline points="1178,1223 1178,1254 1364,1254" fill="none" stroke="#36576b" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow-analytic)" />
+    <text x="1271" y="1245.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#19364a" text-anchor="middle">Отчет по группе</text>
+  </g>
+</svg>

@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="738" viewBox="0 0 1400 738" role="img" aria-labelledby="title desc">
+  <title id="title">Будущее 2.0 · технологический радар</title>
+  <desc id="desc">Десять позиций в четырех секторах. От центра к краю: развивать, внедрить, сохранить выборочно. Справа указаны номера и названия позиций.</desc>
+  <rect width="1400" height="738" fill="#ffffff" />
+  <text id="heading" x="40" y="55.06" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#16374a" text-anchor="start">Будущее 2.0 · технологический радар</text>
+  <text id="sub" x="42" y="90.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#465f6c" text-anchor="start">Горизонт — один год. Сектор показывает область применения, кольцо — решение по технологии или практике.</text>
+  <rect id="top-rule" x="40" y="111" width="1320" height="1" fill="#c7d6dc" />
+  <g id="ring-retain">
+    <circle cx="348" cy="397" r="234" fill="#faf1e2" stroke="#c9b797" stroke-width="1.3" />
+  </g>
+  <g id="ring-introduce">
+    <circle cx="348" cy="397" r="161" fill="#e9f2f9" stroke="#a4bed1" stroke-width="1.3" />
+  </g>
+  <g id="ring-grow">
+    <circle cx="348" cy="397" r="87" fill="#dff2e9" stroke="#94b9a9" stroke-width="1.3" />
+  </g>
+  <rect id="sector-line-v" x="347.35" y="163" width="1.3" height="468" fill="#8199a1" />
+  <rect id="sector-line-h" x="114" y="396.35" width="468" height="1.3" fill="#8199a1" />
+  <text id="sector-nw" x="182.0" y="148.96" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#16374a" text-anchor="middle">Данные и аналитика</text>
+  <text id="sector-ne" x="510.0" y="148.96" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#16374a" text-anchor="middle">Доменные приложения</text>
+  <text id="sector-sw" x="179.0" y="660.96" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#16374a" text-anchor="middle">Интеграции и контракты</text>
+  <text id="sector-se" x="513.0" y="660.96" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#16374a" text-anchor="middle">Портал и инфраструктура</text>
+  <g id="point-01">
+    <circle cx="209" cy="260" r="17" fill="#875722" stroke="#ffffff" stroke-width="1.8" />
+    <text x="209" y="265" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">01</text>
+  </g>
+  <g id="point-02">
+    <circle cx="488" cy="261" r="17" fill="#875722" stroke="#ffffff" stroke-width="1.8" />
+    <text x="488" y="266" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">02</text>
+  </g>
+  <g id="point-03">
+    <circle cx="213" cy="539" r="17" fill="#875722" stroke="#ffffff" stroke-width="1.8" />
+    <text x="213" y="544" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">03</text>
+  </g>
+  <g id="point-04">
+    <circle cx="373" cy="340" r="17" fill="#196253" stroke="#ffffff" stroke-width="1.8" />
+    <text x="373" y="345" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">04</text>
+  </g>
+  <g id="point-05">
+    <circle cx="404" cy="375" r="17" fill="#196253" stroke="#ffffff" stroke-width="1.8" />
+    <text x="404" y="380" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">05</text>
+  </g>
+  <g id="point-06">
+    <circle cx="258" cy="488" r="17" fill="#205c87" stroke="#ffffff" stroke-width="1.8" />
+    <text x="258" y="493" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">06</text>
+  </g>
+  <g id="point-07">
+    <circle cx="257" cy="310" r="17" fill="#205c87" stroke="#ffffff" stroke-width="1.8" />
+    <text x="257" y="315" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">07</text>
+  </g>
+  <g id="point-08">
+    <circle cx="306" cy="356" r="17" fill="#196253" stroke="#ffffff" stroke-width="1.8" />
+    <text x="306" y="361" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">08</text>
+  </g>
+  <g id="point-09">
+    <circle cx="401" cy="512" r="17" fill="#205c87" stroke="#ffffff" stroke-width="1.8" />
+    <text x="401" y="517" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">09</text>
+  </g>
+  <g id="point-10">
+    <circle cx="464" cy="448" r="17" fill="#205c87" stroke="#ffffff" stroke-width="1.8" />
+    <text x="464" y="453" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">10</text>
+  </g>
+  <rect id="panel-line" x="686" y="133" width="1" height="537" fill="#d4dfe3" />
+  <rect id="accent-grow" x="712" y="135" width="4" height="27" fill="#196253" />
+  <text id="decision-grow" x="727" y="155.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#196253" text-anchor="start">Развивать</text>
+  <text id="area-grow" x="1356" y="152.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#465f6c" text-anchor="end">Внутреннее кольцо</text>
+  <text id="definition-grow" x="727" y="183.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#465f6c" text-anchor="start">Сохраняем технологию и расширяем ее роль в целевой архитектуре.</text>
+  <g id="key-04">
+    <circle cx="743" cy="209" r="12" fill="#196253" stroke="none" stroke-width="0" />
+    <text x="743" y="214" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">04</text>
+  </g>
+  <text id="name-04" x="767" y="214.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Python для медицинского ИИ</text>
+  <g id="key-05">
+    <circle cx="743" cy="240" r="12" fill="#196253" stroke="none" stroke-width="0" />
+    <text x="743" y="245" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">05</text>
+  </g>
+  <text id="name-05" x="767" y="245.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Go и Java для финтеха</text>
+  <g id="key-08">
+    <circle cx="743" cy="271" r="12" fill="#196253" stroke="none" stroke-width="0" />
+    <text x="743" y="276" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">08</text>
+  </g>
+  <text id="name-08" x="767" y="276.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Power BI и модель показателей</text>
+  <rect id="accent-introduce" x="712" y="306" width="4" height="27" fill="#205c87" />
+  <text id="decision-introduce" x="727" y="326.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#205c87" text-anchor="start">Внедрить</text>
+  <text id="area-introduce" x="1356" y="323.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#465f6c" text-anchor="end">Среднее кольцо</text>
+  <text id="definition-introduce" x="727" y="354.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#465f6c" text-anchor="start">Вводим решение в эксплуатацию или закрепляем общую практику.</text>
+  <g id="key-06">
+    <circle cx="743" cy="380" r="12" fill="#205c87" stroke="none" stroke-width="0" />
+    <text x="743" y="385" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">06</text>
+  </g>
+  <text id="name-06" x="767" y="385.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Контракты доменов · FastAPI (P5) и Python (P6)</text>
+  <g id="key-07">
+    <circle cx="743" cy="411" r="12" fill="#205c87" stroke="none" stroke-width="0" />
+    <text x="743" y="416" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">07</text>
+  </g>
+  <text id="name-07" x="767" y="416.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">ClickHouse · витрина D4 и агрегаты P7</text>
+  <g id="key-09">
+    <circle cx="743" cy="442" r="12" fill="#205c87" stroke="none" stroke-width="0" />
+    <text x="743" y="447" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">09</text>
+  </g>
+  <text id="name-09" x="767" y="447.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Портал самообслуживания · Power BI JavaScript SDK</text>
+  <g id="key-10">
+    <circle cx="743" cy="473" r="12" fill="#205c87" stroke="none" stroke-width="0" />
+    <text x="743" y="478" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">10</text>
+  </g>
+  <text id="name-10" x="767" y="478.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Облачные среды доменов · Terraform и IaC</text>
+  <rect id="accent-retain" x="712" y="516" width="4" height="27" fill="#875722" />
+  <text id="decision-retain" x="727" y="536.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#875722" text-anchor="start">Сохранить выборочно</text>
+  <text id="area-retain" x="1356" y="533.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#465f6c" text-anchor="end">Внешнее кольцо</text>
+  <text id="definition-retain" x="727" y="564.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#465f6c" text-anchor="start">Поддерживаем действующие операции и маршруты на время перехода.</text>
+  <g id="key-01">
+    <circle cx="743" cy="590" r="12" fill="#875722" stroke="none" stroke-width="0" />
+    <text x="743" y="595" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">01</text>
+  </g>
+  <text id="name-01" x="767" y="595.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Microsoft SQL Server 2008</text>
+  <g id="key-02">
+    <circle cx="743" cy="621" r="12" fill="#875722" stroke="none" stroke-width="0" />
+    <text x="743" y="626" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">02</text>
+  </g>
+  <text id="name-02" x="767" y="626.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">PowerBuilder</text>
+  <g id="key-03">
+    <circle cx="743" cy="652" r="12" fill="#875722" stroke="none" stroke-width="0" />
+    <text x="743" y="657" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff">03</text>
+  </g>
+  <text id="name-03" x="767" y="657.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16374a" text-anchor="start">Apache Camel / ESB</text>
+  <rect id="foot-rule" x="40" y="689" width="1320" height="1" fill="#c7d6dc" />
+  <text id="foot" x="42" y="718.94" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#465f6c" text-anchor="start">Номера 01–10 соответствуют позициям в таблице с текущим применением, решением на год и бизнес-сценарием.</text>
+</svg>
